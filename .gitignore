@@ -1,9 +1,28 @@
-node_modules/
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
 venv/
+.venv/
 __pycache__/
-*.pyc
-.ipynb_checkpoints
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# App data / vector stores
 data/
 *.csv
-.env
 
+# Node
+node_modules/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
